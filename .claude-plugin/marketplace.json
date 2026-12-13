@@ -1,0 +1,14 @@
+{
+  "name": "simply-skills",
+  "owner": {
+    "name": "Petar Stoykov"
+  },
+  "description": "Simple agent skills.",
+  "plugins": [
+    {
+      "name": "simply-skills",
+      "source": "./",
+      "description": "Simple agent skills."
+    }
+  ]
+}

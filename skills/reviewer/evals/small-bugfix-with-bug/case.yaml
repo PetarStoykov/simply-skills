@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: small-bugfix-with-bug
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  A review summarising the switch to 1-based pages in pagination.py and views.py, a small diagram, and a findings section that flags the off-by-one (end = page*size + 1 returns size+1 items).

@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: refactor-module-split
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  A review explaining that billing.py was split into a billing package (taxes, invoices, payments, __init__ re-exports) and callers were updated, with a diagram showing the new modules and who imports what, and a findings section.

@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: feature-branch-with-many-tests
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  A review with an overview, one plain sentence for each of the 7 non-test changed files (config, metrics, retry, deliver, deadletter, worker, README) plus single lines for the 8 test files and the lockfile, an HTML diagram page showing retry/deliver/worker/deadletter relationships, and a findings section.
