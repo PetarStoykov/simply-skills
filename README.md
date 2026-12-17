@@ -7,6 +7,7 @@ Personal Claude Code skills, shipped as one plugin that is also its own marketpl
 | Skill | What it does |
 |---|---|
 | `reviewer` | Reviews the checked-out branch or its PR: runs the built-in `/code-review` for bugs, adds a one-sentence summary per changed file (tests collapsed into one line) and a diagram of the change as an HTML page. Say "make a review" or run `/simply-skills:reviewer`. |
+| `pr-dashboard` | Opens a dashboard of open PRs across the GitHub repos you follow, grouped by repo, with review status, CI, approvals and a marker on PRs waiting for your review. Filter by user story (Jira key in the PR title). The first run asks for your repos and saves them to `~/.config/pr-dashboard/config.json`. Needs `gh` and `python3`; Jira titles are optional. Say "show my PR dashboard". |
 
 ## Install
 
