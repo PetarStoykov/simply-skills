@@ -1,7 +1,7 @@
 {
   "name": "simply-skills",
-  "description": "Petar's personal Claude Code skills, starting with reviewer: PR reviews with a one-sentence-per-file summary and a change diagram.",
-  "version": "0.0.1",
+  "description": "Petar's personal Claude Code skills: reviewer (PR reviews with a summary per file and a change diagram) and pr-dashboard (open PRs across your repos, filterable by user story).",
+  "version": "0.0.2",
   "author": {
     "name": "Petar Stoykov"
   }
